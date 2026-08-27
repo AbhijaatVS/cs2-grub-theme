@@ -1,0 +1,12 @@
+# Git Ignore for GRUB Themes
+*.bak*
+*.log
+*.tmp
+*~
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+debug_*.png
+test_*.py
